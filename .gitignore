@@ -1,0 +1,69 @@
+### Node / JS ###
+node_modules/
+dist/
+build/
+coverage/
+/.vite/
+/.turbo/
+.env
+.env.local
+.env.*.local
+.DS_Store
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+/.pnp/
+/.pnp.js
+
+### Bun / lockfiles ###
+/*.lock
+bun.lockb
+
+### TypeScript ###
+*.tsbuildinfo
+
+### Python ###
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+### IDEs ###
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+### Misc ###
+coverage/
+.cache/
+/.staging/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

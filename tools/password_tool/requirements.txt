@@ -1,0 +1,7 @@
+zxcvbn-python>=4.4.28
+nltk>=3.8.1
+# Optional GUI dependency: Tkinter is part of the stdlib on most systems
+# If packaging for Windows, install via the Python installer which includes Tk
+
+# Note: Install with:
+# python -m pip install -r requirements.txt
